@@ -20,9 +20,28 @@
 # print(x)
 
 
-text = "Python"
-reversed_text = ""
+# text = "Python"
+# reversed_text = ""
 
-for char in text:
-    reversed_text = char + reversed_text  
-print(reversed_text) 
+# for char in text:
+#     reversed_text = char + reversed_text  
+# print(reversed_text) 
+
+string1=input()
+string2=input()
+if len(string1)!=len(string2):
+    print(False)
+freq={}
+for ch in string1:
+    freq[ch]=freq.get(ch,0)+1
+for ch in string2:
+    if ch not in freq:
+        print(False)
+        break
+    else:
+        freq[ch]=freq[ch]-1
+else:
+    print(True)
+
+
+    
